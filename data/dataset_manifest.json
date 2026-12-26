@@ -1,0 +1,56 @@
+{
+  "config_sha256": "76529e25089df704e5f575e337fabf321e15ba075994144a589363225c9b38e8",
+  "blind_eval_sha256": "10cd90dd2a9d415062a2499e6963ab7c65e1382ce68149bd7370ef3daf6df043",
+  "tokenizer_sha256": "523eed3b50ca99c29b5400d958b6aca3c1491422958b0a6643b63289a505ca2e",
+  "collection_stats": {
+    "en": {
+      "docs": 6189,
+      "chars": 30007009,
+      "dups_removed": 0,
+      "decontam_removed": 0
+    },
+    "hi": {
+      "docs": 5526,
+      "chars": 21002334,
+      "dups_removed": 340,
+      "decontam_removed": 0
+    },
+    "hinglish": {
+      "docs": 144581,
+      "chars": 7564645,
+      "dups_removed": 23606,
+      "decontam_removed": 0
+    },
+    "math": {
+      "train_docs": 40000,
+      "val_docs": 2000
+    }
+  },
+  "shards": {
+    "train.bin": {
+      "tokens": 15895535,
+      "size_mb": 30.32,
+      "sha256": "6bbaae1536c7e1c3"
+    },
+    "val_en.bin": {
+      "tokens": 343269,
+      "size_mb": 0.65,
+      "sha256": "4b8b8452215e016a"
+    },
+    "val_hi.bin": {
+      "tokens": 315408,
+      "size_mb": 0.6,
+      "sha256": "b720e209588aa2c6"
+    },
+    "val_hinglish.bin": {
+      "tokens": 101896,
+      "size_mb": 0.19,
+      "sha256": "1e087dda20a7670d"
+    },
+    "val_math.bin": {
+      "tokens": 33060,
+      "size_mb": 0.06,
+      "sha256": "462c73c093efda6e"
+    }
+  }
+}

@@ -1,0 +1,195 @@
+[
+  {
+    "id": "en_phy_01",
+    "lang": "en",
+    "subject": "physics",
+    "prompt": "Newton's second law of motion states that force equals",
+    "expected_keywords": [
+      "mass",
+      "acceleration"
+    ]
+  },
+  {
+    "id": "en_bio_01",
+    "lang": "en",
+    "subject": "biology",
+    "prompt": "During photosynthesis, plants convert sunlight, water, and carbon dioxide into",
+    "expected_keywords": [
+      "glucose",
+      "oxygen"
+    ]
+  },
+  {
+    "id": "en_chm_01",
+    "lang": "en",
+    "subject": "chemistry",
+    "prompt": "The atomic number of an element is defined by the number of",
+    "expected_keywords": [
+      "protons"
+    ]
+  },
+  {
+    "id": "en_his_01",
+    "lang": "en",
+    "subject": "history",
+    "prompt": "The Industrial Revolution began in Great Britain in the",
+    "expected_keywords": [
+      "18th",
+      "eighteenth"
+    ]
+  },
+  {
+    "id": "en_geo_01",
+    "lang": "en",
+    "subject": "geography",
+    "prompt": "The equator divides the Earth into the Northern and",
+    "expected_keywords": [
+      "Southern",
+      "Hemisphere"
+    ]
+  },
+  {
+    "id": "en_eco_01",
+    "lang": "en",
+    "subject": "economics",
+    "prompt": "In economics, when demand increases while supply stays constant, the equilibrium price",
+    "expected_keywords": [
+      "increases",
+      "rises"
+    ]
+  },
+  {
+    "id": "en_it_01",
+    "lang": "en",
+    "subject": "it",
+    "prompt": "In computer networks, HTTP stands for Hypertext",
+    "expected_keywords": [
+      "Transfer",
+      "Protocol"
+    ]
+  },
+  {
+    "id": "hi_phy_01",
+    "lang": "hi",
+    "subject": "physics",
+    "prompt": "गुरुत्वाकर्षण बल पृथ्वी की ओर वस्तुओं को",
+    "expected_keywords": [
+      "आकर्षित",
+      "खींचता"
+    ]
+  },
+  {
+    "id": "hi_bio_01",
+    "lang": "hi",
+    "subject": "biology",
+    "prompt": "मानव शरीर में रक्त को पंप करने वाला मुख्य अंग",
+    "expected_keywords": [
+      "हृदय",
+      "दिल"
+    ]
+  },
+  {
+    "id": "hi_geo_01",
+    "lang": "hi",
+    "subject": "geography",
+    "prompt": "भारत की सबसे लंबी और प्रमुख नदी",
+    "expected_keywords": [
+      "गंगा"
+    ]
+  },
+  {
+    "id": "hi_his_01",
+    "lang": "hi",
+    "subject": "history",
+    "prompt": "भारत का संविधान 26 जनवरी 1950 को",
+    "expected_keywords": [
+      "लागू"
+    ]
+  },
+  {
+    "id": "hi_eco_01",
+    "lang": "hi",
+    "subject": "economics",
+    "prompt": "भारत का केंद्रीय बैंक भारतीय रिजर्व बैंक",
+    "expected_keywords": [
+      "मुद्रा",
+      "बैंक"
+    ]
+  },
+  {
+    "id": "hg_phy_01",
+    "lang": "hinglish",
+    "subject": "physics",
+    "prompt": "Gravity kaise kaam karti hai aur objects neeche kyun",
+    "expected_keywords": [
+      "girte",
+      "force"
+    ]
+  },
+  {
+    "id": "hg_bio_01",
+    "lang": "hinglish",
+    "subject": "biology",
+    "prompt": "Human body mein oxygen carry karne ka kaam",
+    "expected_keywords": [
+      "blood",
+      "hemoglobin"
+    ]
+  },
+  {
+    "id": "hg_eco_01",
+    "lang": "hinglish",
+    "subject": "economics",
+    "prompt": "Inflation badhne se cheezon ki price aur purchasing power par",
+    "expected_keywords": [
+      "asar",
+      "kam"
+    ]
+  },
+  {
+    "id": "hg_it_01",
+    "lang": "hinglish",
+    "subject": "it",
+    "prompt": "Computer mein RAM aur ROM ke beech main difference yeh hai ki",
+    "expected_keywords": [
+      "temporary",
+      "volatile"
+    ]
+  },
+  {
+    "id": "ma_01",
+    "lang": "math",
+    "subject": "arithmetic",
+    "prompt": "Calculate: 47 + 38 =",
+    "expected_keywords": [
+      "85"
+    ]
+  },
+  {
+    "id": "ma_02",
+    "lang": "math",
+    "subject": "arithmetic",
+    "prompt": "Calculate: 125 - 48 =",
+    "expected_keywords": [
+      "77"
+    ]
+  },
+  {
+    "id": "ma_03",
+    "lang": "math",
+    "subject": "arithmetic",
+    "prompt": "Calculate: 14 * 12 =",
+    "expected_keywords": [
+      "168"
+    ]
+  },
+  {
+    "id": "ma_04",
+    "lang": "math",
+    "subject": "arithmetic",
+    "prompt": "Calculate: 20% of 250 =",
+    "expected_keywords": [
+      "50"
+    ]
+  }
+]
