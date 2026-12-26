@@ -1,0 +1,235 @@
+[
+  {
+    "id": "en_phy_01",
+    "lang": "en",
+    "subject": "physics",
+    "prompt": "Newton's second law of motion states that force equals",
+    "expected_keywords": [
+      "mass",
+      "acceleration"
+    ],
+    "output": " 15 to 15 percent of the time. The first time, the second half of the 15th century, the second half",
+    "keyword_hit": false
+  },
+  {
+    "id": "en_bio_01",
+    "lang": "en",
+    "subject": "biology",
+    "prompt": "During photosynthesis, plants convert sunlight, water, and carbon dioxide into",
+    "expected_keywords": [
+      "glucose",
+      "oxygen"
+    ],
+    "output": " the atmosphere. The new technology is a new technology that uses the technology to help the environment and to help the environment and to help the environment and to",
+    "keyword_hit": false
+  },
+  {
+    "id": "en_chm_01",
+    "lang": "en",
+    "subject": "chemistry",
+    "prompt": "The atomic number of an element is defined by the number of",
+    "expected_keywords": [
+      "protons"
+    ],
+    "output": " different types of vectors. The number of cases is defined as the number of vectors. The number of cases is defined as the number of ve",
+    "keyword_hit": false
+  },
+  {
+    "id": "en_his_01",
+    "lang": "en",
+    "subject": "history",
+    "prompt": "The Industrial Revolution began in Great Britain in the",
+    "expected_keywords": [
+      "18th",
+      "eighteenth"
+    ],
+    "output": " 1970s. The first European Union in the United States was the first European Union in 1970. The first European",
+    "keyword_hit": false
+  },
+  {
+    "id": "en_geo_01",
+    "lang": "en",
+    "subject": "geography",
+    "prompt": "The equator divides the Earth into the Northern and",
+    "expected_keywords": [
+      "Southern",
+      "Hemisphere"
+    ],
+    "output": " the Earth. The first mission is to be the first mission to the Earth, the first mission to the Earth, the first mission to the Earth.",
+    "keyword_hit": false
+  },
+  {
+    "id": "en_eco_01",
+    "lang": "en",
+    "subject": "economics",
+    "prompt": "In economics, when demand increases while supply stays constant, the equilibrium price",
+    "expected_keywords": [
+      "increases",
+      "rises"
+    ],
+    "output": " is 100.5%. The cost of the market is 10.5%. The cost of the market is 1",
+    "keyword_hit": false
+  },
+  {
+    "id": "en_it_01",
+    "lang": "en",
+    "subject": "it",
+    "prompt": "In computer networks, HTTP stands for Hypertext",
+    "expected_keywords": [
+      "Transfer",
+      "Protocol"
+    ],
+    "output": ". The first computer program is the first computer programming programming and is the first computer programming programming. The programming programming is a",
+    "keyword_hit": false
+  },
+  {
+    "id": "hi_phy_01",
+    "lang": "hi",
+    "subject": "physics",
+    "prompt": "गुरुत्वाकर्षण बल पृथ्वी की ओर वस्तुओं को",
+    "expected_keywords": [
+      "आकर्षित",
+      "खींचता"
+    ],
+    "output": " एक साथ ले जाने की अनुमति देता है। यह पृथ्वी की सतह पर एक छोटा सा ग्रह है जो पृथ्वी के अंदर एक दूसरे से अलग है। यह",
+    "keyword_hit": false
+  },
+  {
+    "id": "hi_bio_01",
+    "lang": "hi",
+    "subject": "biology",
+    "prompt": "मानव शरीर में रक्त को पंप करने वाला मुख्य अंग",
+    "expected_keywords": [
+      "हृदय",
+      "दिल"
+    ],
+    "output": " है। यह एक ही अंग है। यह एक प्रकार का होता है। यह एक प्रकार का होता है। यह एक प्रकार का होता है। यह",
+    "keyword_hit": false
+  },
+  {
+    "id": "hi_geo_01",
+    "lang": "hi",
+    "subject": "geography",
+    "prompt": "भारत की सबसे लंबी और प्रमुख नदी",
+    "expected_keywords": [
+      "गंगा"
+    ],
+    "output": " है। यह भारत की सबसे बड़ी नदी है। यह भारत की सबसे बड़ी नदी है। भारत की सबसे बड़ी नदी है। भारत की सबसे बड़ी नदी",
+    "keyword_hit": false
+  },
+  {
+    "id": "hi_his_01",
+    "lang": "hi",
+    "subject": "history",
+    "prompt": "भारत का संविधान 26 जनवरी 1950 को",
+    "expected_keywords": [
+      "लागू"
+    ],
+    "output": " समाप्त हुआ। 1950 के दशक में भारत के संविधान के अनुच्छेद 195-195 के अनुसार भारत की संविधान",
+    "keyword_hit": false
+  },
+  {
+    "id": "hi_eco_01",
+    "lang": "hi",
+    "subject": "economics",
+    "prompt": "भारत का केंद्रीय बैंक भारतीय रिजर्व बैंक",
+    "expected_keywords": [
+      "मुद्रा",
+      "बैंक"
+    ],
+    "output": " भारत का सबसे बड़ा बैंक है। भारत का सबसे बड़ा बैंक है। भारत में बैंक का बैंक भारत का सबसे बड़ा बैंक है। भारत में बैंक का",
+    "keyword_hit": true
+  },
+  {
+    "id": "hg_phy_01",
+    "lang": "hinglish",
+    "subject": "physics",
+    "prompt": "Gravity kaise kaam karti hai aur objects neeche kyun",
+    "expected_keywords": [
+      "girte",
+      "force"
+    ],
+    "output": "ki wo log log log log logs par aayegi",
+    "keyword_hit": false
+  },
+  {
+    "id": "hg_bio_01",
+    "lang": "hinglish",
+    "subject": "biology",
+    "prompt": "Human body mein oxygen carry karne ka kaam",
+    "expected_keywords": [
+      "blood",
+      "hemoglobin"
+    ],
+    "output": " kar raha hai.",
+    "keyword_hit": false
+  },
+  {
+    "id": "hg_eco_01",
+    "lang": "hinglish",
+    "subject": "economics",
+    "prompt": "Inflation badhne se cheezon ki price aur purchasing power par",
+    "expected_keywords": [
+      "asar",
+      "kam"
+    ],
+    "output": ".",
+    "keyword_hit": false
+  },
+  {
+    "id": "hg_it_01",
+    "lang": "hinglish",
+    "subject": "it",
+    "prompt": "Computer mein RAM aur ROM ke beech main difference yeh hai ki",
+    "expected_keywords": [
+      "temporary",
+      "volatile"
+    ],
+    "output": " wo 100000000 se chal raha hai",
+    "keyword_hit": false
+  },
+  {
+    "id": "ma_01",
+    "lang": "math",
+    "subject": "arithmetic",
+    "prompt": "Calculate: 47 + 38 =",
+    "expected_keywords": [
+      "85"
+    ],
+    "output": " 175",
+    "keyword_hit": false
+  },
+  {
+    "id": "ma_02",
+    "lang": "math",
+    "subject": "arithmetic",
+    "prompt": "Calculate: 125 - 48 =",
+    "expected_keywords": [
+      "77"
+    ],
+    "output": " 107",
+    "keyword_hit": false
+  },
+  {
+    "id": "ma_03",
+    "lang": "math",
+    "subject": "arithmetic",
+    "prompt": "Calculate: 14 * 12 =",
+    "expected_keywords": [
+      "168"
+    ],
+    "output": " 104",
+    "keyword_hit": false
+  },
+  {
+    "id": "ma_04",
+    "lang": "math",
+    "subject": "arithmetic",
+    "prompt": "Calculate: 20% of 250 =",
+    "expected_keywords": [
+      "50"
+    ],
+    "output": " 40",
+    "keyword_hit": false
+  }
+]
