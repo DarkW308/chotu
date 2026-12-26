@@ -1,0 +1,25 @@
+{
+  "en": {
+    "file": "en_sample.txt",
+    "docs": 2549,
+    "chars": 12500915,
+    "sha256": "393a04db7f01c1a96797e1e43442eb80acd713eae8017b104ee60f6774b54c35"
+  },
+  "hi": {
+    "file": "hi_sample.txt",
+    "docs": 1282,
+    "chars": 8781969,
+    "sha256": "3d191c95c458b83ac15957ac060566e4630aeebb098b317ce650de689ee9d081"
+  },
+  "hinglish": {
+    "file": "hinglish_sample.txt",
+    "docs": 76619,
+    "chars": 3750002,
+    "sha256": "b97998ff048a125581cd2ccad0dd677bbbf27957b81388a46aa03c7d3875ac6c"
+  },
+  "math_synth": {
+    "file": "math_sample.txt",
+    "docs": 2000,
+    "sha256": "26e26748fca7c4490e65c2847d6452f6a7a34e08e305003ea0f71eddb24b876b"
+  }
+}
