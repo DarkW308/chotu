@@ -1,0 +1,35 @@
+{
+  "total_tokens": 358910676,
+  "sources": {
+    "fineweb": {
+      "tokens": 180461002,
+      "docs": 147500,
+      "skipped": 345
+    },
+    "stories": {
+      "tokens": 60055196,
+      "docs": 242000,
+      "skipped": 3550
+    },
+    "simplewiki": {
+      "tokens": 40117294,
+      "docs": 93500,
+      "skipped": 2
+    },
+    "hindi": {
+      "tokens": 60207050,
+      "docs": 121500,
+      "skipped": 4317
+    },
+    "hinglish": {
+      "tokens": 6059991,
+      "docs": 147159,
+      "skipped": 39732
+    },
+    "maths": {
+      "tokens": 12010143,
+      "docs": 386500,
+      "skipped": 19048
+    }
+  }
+}

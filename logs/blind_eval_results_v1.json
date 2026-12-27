@@ -1,0 +1,235 @@
+[
+  {
+    "id": "en_phy_01",
+    "lang": "en",
+    "subject": "physics",
+    "prompt": "Newton's second law of motion states that force equals",
+    "expected_keywords": [
+      "mass",
+      "acceleration"
+    ],
+    "output": " the same force in the same way. The law of motion states that the same force is equal to the same force in the same way. The law",
+    "keyword_hit": false
+  },
+  {
+    "id": "en_bio_01",
+    "lang": "en",
+    "subject": "biology",
+    "prompt": "During photosynthesis, plants convert sunlight, water, and carbon dioxide into",
+    "expected_keywords": [
+      "glucose",
+      "oxygen"
+    ],
+    "output": " energy. The process is called photosynthesis. The photosynthesis process is called photosynthesis. The photosynthesis process",
+    "keyword_hit": false
+  },
+  {
+    "id": "en_chm_01",
+    "lang": "en",
+    "subject": "chemistry",
+    "prompt": "The atomic number of an element is defined by the number of",
+    "expected_keywords": [
+      "protons"
+    ],
+    "output": " atoms of the atom. The atomic number of atoms is 1, 2, 3, 4, 5,",
+    "keyword_hit": false
+  },
+  {
+    "id": "en_his_01",
+    "lang": "en",
+    "subject": "history",
+    "prompt": "The Industrial Revolution began in Great Britain in the",
+    "expected_keywords": [
+      "18th",
+      "eighteenth"
+    ],
+    "output": " 1960s. The British had to be a part of the British Empire, and the British had to be a part of the British",
+    "keyword_hit": false
+  },
+  {
+    "id": "en_geo_01",
+    "lang": "en",
+    "subject": "geography",
+    "prompt": "The equator divides the Earth into the Northern and",
+    "expected_keywords": [
+      "Southern",
+      "Hemisphere"
+    ],
+    "output": " Southern parts of the Northern Territory. The equator is the equator, and the equator is the equator. The equator is",
+    "keyword_hit": true
+  },
+  {
+    "id": "en_eco_01",
+    "lang": "en",
+    "subject": "economics",
+    "prompt": "In economics, when demand increases while supply stays constant, the equilibrium price",
+    "expected_keywords": [
+      "increases",
+      "rises"
+    ],
+    "output": " increases. The equilibrium price increases, which is the rate of demand increase, which is the rate of demand increase. The equil",
+    "keyword_hit": true
+  },
+  {
+    "id": "en_it_01",
+    "lang": "en",
+    "subject": "it",
+    "prompt": "In computer networks, HTTP stands for Hypertext",
+    "expected_keywords": [
+      "Transfer",
+      "Protocol"
+    ],
+    "output": ". The HTTP is a computer network that is used to connect the computer to the computer. The HTTP is a computer network",
+    "keyword_hit": false
+  },
+  {
+    "id": "hi_phy_01",
+    "lang": "hi",
+    "subject": "physics",
+    "prompt": "गुरुत्वाकर्षण बल पृथ्वी की ओर वस्तुओं को",
+    "expected_keywords": [
+      "आकर्षित",
+      "खींचता"
+    ],
+    "output": " दूर करने के लिए एक विशाल बल का निर्माण किया। इस बल का निर्माण 1960 में किया गया था। इस बल का निर्माण ",
+    "keyword_hit": false
+  },
+  {
+    "id": "hi_bio_01",
+    "lang": "hi",
+    "subject": "biology",
+    "prompt": "मानव शरीर में रक्त को पंप करने वाला मुख्य अंग",
+    "expected_keywords": [
+      "हृदय",
+      "दिल"
+    ],
+    "output": " है। यह शरीर में रक्त को पंप करने वाला होता है। यह शरीर में रक्त को पंप करने वाला होता है। यह शरीर में रक्त",
+    "keyword_hit": false
+  },
+  {
+    "id": "hi_geo_01",
+    "lang": "hi",
+    "subject": "geography",
+    "prompt": "भारत की सबसे लंबी और प्रमुख नदी",
+    "expected_keywords": [
+      "गंगा"
+    ],
+    "output": " है। यह एक छोटा सा जलप्रपात है। यह एक छोटा सा जलप्रपात है। यह जलप्रपात 19वीं शताब्दी के",
+    "keyword_hit": false
+  },
+  {
+    "id": "hi_his_01",
+    "lang": "hi",
+    "subject": "history",
+    "prompt": "भारत का संविधान 26 जनवरी 1950 को",
+    "expected_keywords": [
+      "लागू"
+    ],
+    "output": " हुआ। 1950 में, 1950 में, 1950 में, 1950 में,",
+    "keyword_hit": false
+  },
+  {
+    "id": "hi_eco_01",
+    "lang": "hi",
+    "subject": "economics",
+    "prompt": "भारत का केंद्रीय बैंक भारतीय रिजर्व बैंक",
+    "expected_keywords": [
+      "मुद्रा",
+      "बैंक"
+    ],
+    "output": " (आईपीएस) के साथ विलय कर दिया गया। 1999 में, भारत सरकार ने 1999 में एक बैंक",
+    "keyword_hit": true
+  },
+  {
+    "id": "hg_phy_01",
+    "lang": "hinglish",
+    "subject": "physics",
+    "prompt": "Gravity kaise kaam karti hai aur objects neeche kyun",
+    "expected_keywords": [
+      "girte",
+      "force"
+    ],
+    "output": "ki",
+    "keyword_hit": false
+  },
+  {
+    "id": "hg_bio_01",
+    "lang": "hinglish",
+    "subject": "biology",
+    "prompt": "Human body mein oxygen carry karne ka kaam",
+    "expected_keywords": [
+      "blood",
+      "hemoglobin"
+    ],
+    "output": " kar rahe hai",
+    "keyword_hit": false
+  },
+  {
+    "id": "hg_eco_01",
+    "lang": "hinglish",
+    "subject": "economics",
+    "prompt": "Inflation badhne se cheezon ki price aur purchasing power par",
+    "expected_keywords": [
+      "asar",
+      "kam"
+    ],
+    "output": "don ke liye",
+    "keyword_hit": false
+  },
+  {
+    "id": "hg_it_01",
+    "lang": "hinglish",
+    "subject": "it",
+    "prompt": "Computer mein RAM aur ROM ke beech main difference yeh hai ki",
+    "expected_keywords": [
+      "temporary",
+      "volatile"
+    ],
+    "output": " voh bahut pasand hai",
+    "keyword_hit": false
+  },
+  {
+    "id": "ma_01",
+    "lang": "math",
+    "subject": "arithmetic",
+    "prompt": "Calculate: 47 + 38 =",
+    "expected_keywords": [
+      "85"
+    ],
+    "output": " <|calc|>47+38<|/calc|> 85",
+    "keyword_hit": true
+  },
+  {
+    "id": "ma_02",
+    "lang": "math",
+    "subject": "arithmetic",
+    "prompt": "Calculate: 125 - 48 =",
+    "expected_keywords": [
+      "77"
+    ],
+    "output": " <|calc|>125-48<|/calc|> 77",
+    "keyword_hit": true
+  },
+  {
+    "id": "ma_03",
+    "lang": "math",
+    "subject": "arithmetic",
+    "prompt": "Calculate: 14 * 12 =",
+    "expected_keywords": [
+      "168"
+    ],
+    "output": " <|calc|>14*14<|/calc|> 196",
+    "keyword_hit": false
+  },
+  {
+    "id": "ma_04",
+    "lang": "math",
+    "subject": "arithmetic",
+    "prompt": "Calculate: 20% of 250 =",
+    "expected_keywords": [
+      "50"
+    ],
+    "output": " <|calc|>20*250/100<|/calc|> 50",
+    "keyword_hit": true
+  }
+]
