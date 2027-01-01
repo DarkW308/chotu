@@ -62,7 +62,7 @@ def main():
     results = []
     for it in items:
         out = complete(model, tok, it["prompt"], device)
-        hit = any(found(k, out) for k in it["expected_keywords"])
+        hit = any(found(k, out.split("<|/calc|>")[-1]) for k in it["expected_keywords"])
         score[it["lang"]][0] += hit
         score[it["lang"]][1] += 1
         results.append({**it, "output": out, "keyword_hit": hit})

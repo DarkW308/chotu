@@ -1,0 +1,324 @@
+[
+  {
+    "id": "easy_en_01",
+    "lang": "en",
+    "prompt": "Water freezes at",
+    "expected_keywords": [
+      "0",
+      "zero",
+      "32"
+    ],
+    "output": "Water freezes at high altitudes of 18.5 degrees Fahrenheit",
+    "keyword_hit": false
+  },
+  {
+    "id": "easy_en_02",
+    "lang": "en",
+    "prompt": "Water boils at",
+    "expected_keywords": [
+      "100",
+      "212"
+    ],
+    "output": "Water boils at the top of the list are: - Air boils at the top of the list - Air boils at the bottom of",
+    "keyword_hit": false
+  },
+  {
+    "id": "easy_en_03",
+    "lang": "en",
+    "prompt": "The opposite of hot is",
+    "expected_keywords": [
+      "cold"
+    ],
+    "output": "The opposite of hot is hot.",
+    "keyword_hit": false
+  },
+  {
+    "id": "easy_en_04",
+    "lang": "en",
+    "prompt": "The sun rises in the",
+    "expected_keywords": [
+      "east"
+    ],
+    "output": "The sun rises in the sky, its rays shine brightly in the night sky.",
+    "keyword_hit": false
+  },
+  {
+    "id": "easy_en_05",
+    "lang": "en",
+    "prompt": "The capital of India is",
+    "expected_keywords": [
+      "Delhi"
+    ],
+    "output": "The capital of India is Bhubaneswar.",
+    "keyword_hit": false
+  },
+  {
+    "id": "easy_en_06",
+    "lang": "en",
+    "prompt": "The colour of a clear sky is",
+    "expected_keywords": [
+      "blue"
+    ],
+    "output": "The colour of a clear sky is yellow.",
+    "keyword_hit": false
+  },
+  {
+    "id": "easy_en_07",
+    "lang": "en",
+    "prompt": "One week has",
+    "expected_keywords": [
+      "7",
+      "seven"
+    ],
+    "output": "The 10-year-olds had a long, curious, and curious life. They had a long, curious life,",
+    "keyword_hit": false
+  },
+  {
+    "id": "easy_en_08",
+    "lang": "en",
+    "prompt": "The largest planet in our solar system is",
+    "expected_keywords": [
+      "Jupiter"
+    ],
+    "output": "The largest planet in our solar system is the Earth's crust, which is composed of a large, large, large, large, large,",
+    "keyword_hit": false
+  },
+  {
+    "id": "easy_hi_01",
+    "lang": "hi",
+    "prompt": "भारत की राजधानी",
+    "expected_keywords": [
+      "दिल्ली"
+    ],
+    "output": "भारत की राजधानी काठमांडू है।",
+    "keyword_hit": false
+  },
+  {
+    "id": "easy_hi_02",
+    "lang": "hi",
+    "prompt": "सूरज निकलने की दिशा है",
+    "expected_keywords": [
+      "पूर्व",
+      "पूरब"
+    ],
+    "output": "सूरज निकलने की दिशा में एक नया नया नया नया नया नया नया नया नया नया नया नया नया नया नया नया नया नया नया नया नया नया",
+    "keyword_hit": false
+  },
+  {
+    "id": "easy_hi_03",
+    "lang": "hi",
+    "prompt": "भारत का राष्ट्रीय पक्षी",
+    "expected_keywords": [
+      "मोर"
+    ],
+    "output": "भारत का राष्ट्रीय पक्षी है।",
+    "keyword_hit": false
+  },
+  {
+    "id": "easy_hi_04",
+    "lang": "hi",
+    "prompt": "दिन का उल्टा होता है",
+    "expected_keywords": [
+      "रात"
+    ],
+    "output": "दिन का उल्टा होता है।",
+    "keyword_hit": false
+  },
+  {
+    "id": "easy_hi_05",
+    "lang": "hi",
+    "prompt": "एक साल में महीने होते हैं",
+    "expected_keywords": [
+      "12",
+      "१२",
+      "बारह"
+    ],
+    "output": "दिए गए समय में, एक दिन, एक दिन, एक दिन, एक दिन, एक दिन, एक दिन, एक दिन, एक दिन,",
+    "keyword_hit": false
+  },
+  {
+    "id": "easy_hi_06",
+    "lang": "hi",
+    "prompt": "गाय के बच्चे को कहते हैं",
+    "expected_keywords": [
+      "बछड़ा",
+      "बछड़े"
+    ],
+    "output": "गाय के बच्चे को कहते हैं।",
+    "keyword_hit": false
+  },
+  {
+    "id": "easy_hi_07",
+    "lang": "hi",
+    "prompt": "पानी का रासायनिक सूत्र है",
+    "expected_keywords": [
+      "H2O",
+      "H₂O"
+    ],
+    "output": "पानी का रासायनिक सूत्र",
+    "keyword_hit": false
+  },
+  {
+    "id": "easy_hi_08",
+    "lang": "hi",
+    "prompt": "इंद्रधनुष में रंग होते हैं",
+    "expected_keywords": [
+      "7",
+      "७",
+      "सात"
+    ],
+    "output": "इंद्रधनुष में रंग होते हैं।",
+    "keyword_hit": false
+  },
+  {
+    "id": "easy_hinglish_01",
+    "lang": "hinglish",
+    "prompt": "Ek hafte mein kitne din hote hain?",
+    "expected_keywords": [
+      "7",
+      "saat",
+      "seven"
+    ],
+    "output": "Ek ka ulta gareeb hota hai.",
+    "keyword_hit": false
+  },
+  {
+    "id": "easy_hinglish_02",
+    "lang": "hinglish",
+    "prompt": "Saaf aasmaan ka rang hota hai",
+    "expected_keywords": [
+      "neela",
+      "nila",
+      "blue"
+    ],
+    "output": "Saafs",
+    "keyword_hit": false
+  },
+  {
+    "id": "easy_hinglish_03",
+    "lang": "hinglish",
+    "prompt": "India ki capital hai",
+    "expected_keywords": [
+      "Delhi",
+      "Dilli"
+    ],
+    "output": "India ki capital hai.",
+    "keyword_hit": false
+  },
+  {
+    "id": "easy_hinglish_04",
+    "lang": "hinglish",
+    "prompt": "Doodh ka rang hota hai",
+    "expected_keywords": [
+      "safed",
+      "white"
+    ],
+    "output": "Doodh ka rang hota hai.",
+    "keyword_hit": false
+  },
+  {
+    "id": "easy_hinglish_05",
+    "lang": "hinglish",
+    "prompt": "Din ka ulta hota hai",
+    "expected_keywords": [
+      "raat",
+      "night"
+    ],
+    "output": "Din ka ulta hota hai",
+    "keyword_hit": false
+  },
+  {
+    "id": "easy_hinglish_06",
+    "lang": "hinglish",
+    "prompt": "Ek ghante mein kitne minute hote hain?",
+    "expected_keywords": [
+      "60",
+      "saath",
+      "sixty"
+    ],
+    "output": "Ek 100000000000000000000000000",
+    "keyword_hit": false
+  },
+  {
+    "id": "easy_hinglish_07",
+    "lang": "hinglish",
+    "prompt": "Suraj kis disha se nikalta hai?",
+    "expected_keywords": [
+      "east",
+      "purab",
+      "poorab"
+    ],
+    "output": "Suraj ki capital Kathmandu hai.",
+    "keyword_hit": false
+  },
+  {
+    "id": "easy_math_01",
+    "lang": "math",
+    "prompt": "Calculate: 36 + 57 =",
+    "expected_keywords": [
+      "93"
+    ],
+    "output": "<|calc|>36+57<|/calc|> 93",
+    "keyword_hit": true
+  },
+  {
+    "id": "easy_math_02",
+    "lang": "math",
+    "prompt": "Calculate: 63 - 27 =",
+    "expected_keywords": [
+      "36"
+    ],
+    "output": "<|calc|>63-27<|/calc|> 36",
+    "keyword_hit": true
+  },
+  {
+    "id": "easy_math_03",
+    "lang": "math",
+    "prompt": "Calculate: 8 * 9 =",
+    "expected_keywords": [
+      "72"
+    ],
+    "output": "<|calc|>8*9<|/calc|> 72",
+    "keyword_hit": true
+  },
+  {
+    "id": "easy_math_04",
+    "lang": "math",
+    "prompt": "Calculate: 144 / 12 =",
+    "expected_keywords": [
+      "12"
+    ],
+    "output": "<|calc|>144/12<|/calc|> 12",
+    "keyword_hit": true
+  },
+  {
+    "id": "easy_math_05",
+    "lang": "math",
+    "prompt": "Calculate: 10% of 450 =",
+    "expected_keywords": [
+      "45"
+    ],
+    "output": "<|calc|>10*450/100<|/calc|> 45",
+    "keyword_hit": true
+  },
+  {
+    "id": "easy_math_06",
+    "lang": "math",
+    "prompt": "Calculate: 215 + 189 =",
+    "expected_keywords": [
+      "404"
+    ],
+    "output": "<|calc|>215+189<|/calc|> 404",
+    "keyword_hit": true
+  },
+  {
+    "id": "easy_math_07",
+    "lang": "math",
+    "prompt": "Calculate: 500 - 275 =",
+    "expected_keywords": [
+      "225"
+    ],
+    "output": "<|calc|>500-275<|/calc|> 225",
+    "keyword_hit": true
+  }
+]

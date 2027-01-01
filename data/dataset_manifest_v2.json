@@ -1,0 +1,17 @@
+{
+  "facts": {
+    "examples": 9280,
+    "tokens": 196000,
+    "skipped": 0
+  },
+  "sums": {
+    "examples": 80000,
+    "tokens": 2138198,
+    "skipped": 0
+  },
+  "open": {
+    "examples": 42412,
+    "tokens": 4170788,
+    "skipped": 608
+  }
+}
